@@ -44,4 +44,4 @@ npm run start:dev
 ## 📡 API
 - **Redirecionamento**: `http://localhost:3000/r/:slug`
 - **Docs**: `http://localhost:3000/docs`
-- **Prefix**: `api/v1`
+- **Prefix**: `r`
